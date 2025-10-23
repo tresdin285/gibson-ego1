@@ -1,0 +1,553 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Moto-Xtreme | All Products</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html"><i class="bi bi-bicycle me-2"></i>Moto-Xtreme</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"><span class="navbar-toggler-icon"></span></button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                    <li class="nav-item"><a class="nav-link" href="index.html"><i class="bi bi-house-door-fill me-2"></i>Home</a></li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle active" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown"><i class="bi bi-tags-fill me-2"></i>Products</a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="products.html">All Products</a></li>
+                            <li><hr class="dropdown-divider"></li>
+                            <li><a class="dropdown-item" href="category1.html">Kawasaki</a></li>
+                            <li><a class="dropdown-item" href="category2.html">Honda</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item"><a class="nav-link" href="about.html"><i class="bi bi-info-circle-fill me-2"></i>About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html"><i class="bi bi-envelope-fill me-2"></i>Contact</a></li>
+                </ul>
+                <div class="d-flex">
+                    <a href="cart.html" class="btn btn-outline-light me-2">
+                        <i class="bi bi-cart-fill me-2"></i>Cart (<span id="cart-count">0</span>)
+                    </a>
+                    <a href="login.html" class="btn btn-success me-2"><i class="bi bi-box-arrow-in-right me-2"></i>Login</a>
+                    <a href="register.html" class="btn btn-outline-success"><i class="bi bi-person-plus-fill me-2"></i>Register</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+    <main class="container my-5">
+        <h1 class="text-center mb-5">All Our Dirt Bikes</h1>
+        <h2 class="mb-4" style="border-bottom: 2px solid #28a745;">Kawasaki</h2>
+        <div class="row">
+            <!-- Kawasaki Products -->
+            <div class="col-md-6 col-lg-3 mb-4">
+                <div class="card h-100 product-card">
+                    <img src="images/kx 450.jpg" class="card-img-top">
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title">Kawasaki KX450</h5>
+                        <p class="card-text">A championship-proven motocross weapon with a powerful 449cc engine, factory-style suspension, and an electric start.</p>
+                        <ul class="list-unstyled mt-3" style="font-size: 0.9rem;">
+                            <li><strong>Engine:</strong> 449cc Liquid-Cooled 4-Stroke</li>
+                            <li><strong>Transmission:</strong> 5-Speed</li>
+                            <li><strong>Starter:</strong> Electric</li>
+                            <li><strong>Fuel Type:</strong> Gasoline</li>
+                        </ul>
+                        <h6 class="card-subtitle mt-auto mb-2 text-muted">₱559,990</h6>
+                        <div class="">
+                            <button class="btn btn-success add-to-cart-btn"
+                                data-name="Kawasaki KX450"
+                                data-price="9599"
+                                data-image="images/kx 450.jpg"
+                            >Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-3 mb-4">
+                <div class="card h-100 product-card">
+                    <img src="images/kx250.jpg" class="card-img-top">
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title">Kawasaki KX250</h5>
+                        <p class="card-text">Dominate the 250 class with its high-revving 249cc engine, slim ergonomics, and launch control for perfect starts.</p>
+                        <ul class="list-unstyled mt-3" style="font-size: 0.9rem;">
+                            <li><strong>Engine:</strong> 249cc Liquid-Cooled 4-Stroke</li>
+                            <li><strong>Transmission:</strong> 5-Speed</li>
+                            <li><strong>Starter:</strong> Electric</li>
+                            <li><strong>Fuel Type:</strong> Gasoline</li>
+                        </ul>
+                        <h6 class="card-subtitle mt-auto mb-2 text-muted">₱495,000</h6>
+                        <div class="">
+                            <button class="btn btn-success add-to-cart-btn"
+                                data-name="Kawasaki KX250"
+                                data-price="7999"
+                                data-image="images/kx250.jpg"
+                            >Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-3 mb-4">
+                <div class="card h-100 product-card">
+                    <img src="images/300r.jpg" class="card-img-top">
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title">Kawasaki KLX300</h5>
+                        <p class="card-text">This versatile dual-sport features a 292cc liquid-cooled engine, perfect for conquering trails and city streets.</p>
+                        <ul class="list-unstyled mt-3" style="font-size: 0.9rem;">
+                            <li><strong>Engine:</strong> 292cc Liquid-Cooled 4-Stroke</li>
+                            <li><strong>Transmission:</strong> 6-Speed</li>
+                            <li><strong>Starter:</strong> Electric</li>
+                            <li><strong>Fuel Type:</strong> Gasoline</li>
+                        </ul>
+                        <h6 class="card-subtitle mt-auto mb-2 text-muted">₱345,000</h6>
+                        <div class="">
+                            <button class="btn btn-success add-to-cart-btn"
+                                data-name="Kawasaki KLX300"
+                                data-price="5999"
+                                data-image="images/300r.jpg"
+                            >Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-3 mb-4">
+                <div class="card h-100 product-card">
+                    <img src="images/2021-Kawasaki-KLX230R-10.webp" class="card-img-top">
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title">Kawasaki KLX230 S</h5>
+                        <p class="card-text">A confidence-inspiring trail bike with a low seat height and a smooth 233cc air-cooled, fuel-injected engine.</p>
+                        <ul class="list-unstyled mt-3" style="font-size: 0.9rem;">
+                            <li><strong>Engine:</strong> 233cc Air-Cooled 4-Stroke</li>
+                            <li><strong>Transmission:</strong> 6-Speed</li>
+                            <li><strong>Starter:</strong> Electric</li>
+                            <li><strong>Fuel Type:</strong> Gasoline</li>
+                        </ul>
+                        <h6 class="card-subtitle mt-auto mb-2 text-muted">₱290,000</h6>
+                        <div class="">
+                            <button class="btn btn-success add-to-cart-btn"
+                                data-name="Kawasaki KLX230 S"
+                                data-price="4999"
+                                data-image="images/2021-Kawasaki-KLX230R-10.webp"
+                            >Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- More Kawasaki Products -->
+            <div class="col-md-6 col-lg-3 mb-4">
+                <div class="card h-100 product-card">
+                    <img src="images/kx112.jpg" class="card-img-top">
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title">Kawasaki KX112</h5>
+                        <p class="card-text">The perfect step up for young racers, this 112cc 2-stroke supermini boasts impressive power and track performance.</p>
+                        <ul class="list-unstyled mt-3" style="font-size: 0.9rem;">
+                            <li><strong>Engine:</strong> 112cc Liquid-Cooled 2-Stroke</li>
+                            <li><strong>Transmission:</strong> 6-Speed</li>
+                            <li><strong>Starter:</strong> Kick</li>
+                            <li><strong>Fuel Type:</strong> Premix (2-Stroke)</li>
+                        </ul>
+                        <h6 class="card-subtitle mt-auto mb-2 text-muted">₱315,000</h6>
+                        <div class="">
+                            <button class="btn btn-success add-to-cart-btn"
+                                data-name="Kawasaki KX112"
+                                data-price="3999"
+                                data-image="images/kx112.jpg"
+                            >Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-3 mb-4">
+                <div class="card h-100 product-card">
+                    <img src="images/klx140r.jpg" class="card-img-top">
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title">Kawasaki KLX140R</h5>
+                        <p class="card-text">A mid-sized play bike with a 144cc air-cooled engine and push-button electric start, great for teens and adults.</p>
+                        <ul class="list-unstyled mt-3" style="font-size: 0.9rem;">
+                            <li><strong>Engine:</strong> 144cc Air-Cooled 4-Stroke</li>
+                            <li><strong>Transmission:</strong> 5-Speed</li>
+                            <li><strong>Starter:</strong> Electric</li>
+                            <li><strong>Fuel Type:</strong> Gasoline</li>
+                        </ul>
+                        <h6 class="card-subtitle mt-auto mb-2 text-muted">₱199,990</h6>
+                        <div class="">
+                            <button class="btn btn-success add-to-cart-btn"
+                                data-name="Kawasaki KLX140R"
+                                data-price="2999"
+                                data-image="images/klx140r.jpg"
+                            >Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-3 mb-4">
+                <div class="card h-100 product-card">
+                    <img src="images/kx-85.avif" class="card-img-top">
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title">Kawasaki KX85</h5>
+                        <p class="card-text">A staple in youth motocross, this 84cc 2-stroke is built with high-performance parts to help shape future champions.</p>
+                        <ul class="list-unstyled mt-3" style="font-size: 0.9rem;">
+                            <li><strong>Engine:</strong> 84cc Liquid-Cooled 2-Stroke</li>
+                            <li><strong>Transmission:</strong> 6-Speed</li>
+                            <li><strong>Starter:</strong> Kick</li>
+                            <li><strong>Fuel Type:</strong> Premix (2-Stroke)</li>
+                        </ul>
+                        <h6 class="card-subtitle mt-auto mb-2 text-muted">₱275,000</h6>
+                        <div class="">
+                            <button class="btn btn-success add-to-cart-btn"
+                                data-name="Kawasaki KX85"
+                                data-price="1999"
+                                data-image="images/kx-85.avif"
+                            >Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-3 mb-4">
+                <div class="card h-100 product-card">
+                    <img src="images/klx110r.webp" class="card-img-top">
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title">Kawasaki KLX110R</h5>
+                        <p class="card-text">The ultimate starter bike, featuring a 112cc engine with an automatic clutch, making it easy for anyone to learn.</p>
+                        <ul class="list-unstyled mt-3" style="font-size: 0.9rem;">
+                            <li><strong>Engine:</strong> 112cc Air-Cooled 4-Stroke</li>
+                            <li><strong>Transmission:</strong> 4-Speed, Auto Clutch</li>
+                            <li><strong>Starter:</strong> Electric & Kick</li>
+                            <li><strong>Fuel Type:</strong> Gasoline</li>
+                        </ul>
+                        <h6 class="card-subtitle mt-auto mb-2 text-muted">₱155,000</h6>
+                        <div class="">
+                            <button class="btn btn-success add-to-cart-btn"
+                                data-name="Kawasaki KLX110R"
+                                data-price="1499"
+                                data-image="images/klx110r.webp"
+                            >Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- Even More Kawasaki -->
+            <div class="col-md-6 col-lg-3 mb-4">
+                <div class="card h-100 product-card">
+                    <img src="images/klx 230s.avif" class="card-img-top">
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title">Kawasaki KLX230R</h5>
+                        <p class="card-text">A full-size recreational trail bike with long-travel suspension and more ground clearance than its dual-sport sibling.</p>
+                        <ul class="list-unstyled mt-3" style="font-size: 0.9rem;">
+                            <li><strong>Engine:</strong> 233cc Air-Cooled 4-Stroke</li>
+                            <li><strong>Transmission:</strong> 6-Speed</li>
+                            <li><strong>Starter:</strong> Electric</li>
+                            <li><strong>Fuel Type:</strong> Gasoline</li>
+                        </ul>
+                        <h6 class="card-subtitle mt-auto mb-2 text-muted">₱295,000</h6>
+                        <div class="">
+                            <button class="btn btn-success add-to-cart-btn"
+                                data-name="Kawasaki KLX230R"
+                                data-price="4999"
+                                data-image="images/klx 230s.avif"
+                            >Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-3 mb-4">
+                <div class="card h-100 product-card">
+                    <img src="images/kx 65.avif" class="card-img-top">
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title">Kawasaki KX65</h5>
+                        <p class="card-text">The first step into motocross, offering a liquid-cooled 64cc 2-stroke engine, manual clutch, and a 6-speed transmission to build skills.</p>
+                        <ul class="list-unstyled mt-3" style="font-size: 0.9rem;">
+                            <li><strong>Engine:</strong> 64cc Liquid-Cooled 2-Stroke</li>
+                            <li><strong>Transmission:</strong> 6-Speed</li>
+                            <li><strong>Starter:</strong> Kick</li>
+                            <li><strong>Fuel Type:</strong> Premix (2-Stroke)</li>
+                        </ul>
+                        <h6 class="card-subtitle mt-auto mb-2 text-muted">₱230,000</h6>
+                        <div class="">
+                            <button class="btn btn-success add-to-cart-btn"
+                                data-name="Kawasaki KX65"
+                                data-price="1299"
+                                data-image="images/kx 65.avif"
+                            >Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <h2 class="my-4" style="border-bottom: 2px solid #dc3545;">Honda</h2>
+        <div class="row">
+            <!-- Honda Products -->
+            <div class="col-md-6 col-lg-3 mb-4">
+                <div class="card h-100 product-card">
+                    <img src="images/450r h.jpg" class="card-img-top">
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title">Honda CRF450R</h5>
+                        <p class="card-text">Honda's flagship motocrosser with a 449cc Unicam engine, selectable torque control, and a chassis built for agility.</p>
+                        <ul class="list-unstyled mt-3" style="font-size: 0.9rem;">
+                            <li><strong>Engine:</strong> 449cc Liquid-Cooled 4-Stroke</li>
+                            <li><strong>Transmission:</strong> 5-Speed</li>
+                            <li><strong>Starter:</strong> Electric</li>
+                            <li><strong>Fuel Type:</strong> Gasoline</li>
+                        </ul>
+                        <h6 class="card-subtitle mt-auto mb-2 text-muted">₱559,990</h6>
+                        <div class="">
+                            <button class="btn btn-success add-to-cart-btn"
+                                data-name="Honda CRF450R"
+                                data-price="9599"
+                                data-image="images/450r h.jpg"
+                            >Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-3 mb-4">
+                <div class="card h-100 product-card">
+                    <img src="images/250r h.avif" class="card-img-top">
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title">Honda CRF250R</h5>
+                        <p class="card-text">Known for its exceptional handling and strong 249cc DOHC engine, this bike is a top contender on any track.</p>
+                        <ul class="list-unstyled mt-3" style="font-size: 0.9rem;">
+                            <li><strong>Engine:</strong> 249cc Liquid-Cooled 4-Stroke</li>
+                            <li><strong>Transmission:</strong> 5-Speed</li>
+                            <li><strong>Starter:</strong> Electric</li>
+                            <li><strong>Fuel Type:</strong> Gasoline</li>
+                        </ul>
+                        <h6 class="card-subtitle mt-auto mb-2 text-muted">₱470,000</h6>
+                        <div class="">
+                            <button class="btn btn-success add-to-cart-btn"
+                                data-name="Honda CRF250R"
+                                data-price="8099"
+                                data-image="images/250r h.avif"
+                            >Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-3 mb-4">
+                <div class="card h-100 product-card">
+                    <img src="images/crf 450x.jpg" class="card-img-top">
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title">Honda CRF450X</h5>
+                        <p class="card-text">A legendary off-road machine with a wide-ratio 6-speed transmission, headlight, and a Baja-proven 449cc engine.</p>
+                        <ul class="list-unstyled mt-3" style="font-size: 0.9rem;">
+                            <li><strong>Engine:</strong> 449cc Liquid-Cooled 4-Stroke</li>
+                            <li><strong>Transmission:</strong> 6-Speed Wide-Ratio</li>
+                            <li><strong>Starter:</strong> Electric</li>
+                            <li><strong>Fuel Type:</strong> Gasoline</li>
+                        </ul>
+                        <h6 class="card-subtitle mt-auto mb-2 text-muted">₱570,000</h6>
+                        <div class="">
+                            <button class="btn btn-success add-to-cart-btn"
+                                data-name="Honda CRF450X"
+                                data-price="8999"
+                                data-image="images/crf 450x.jpg"
+                            >Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-3 mb-4">
+                <div class="card h-100 product-card">
+                    <img src="images/CRF250F-Slider-1.jpg" class="card-img-top">
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title">Honda CRF250F</h5>
+                        <p class="card-text">An incredibly reliable trail bike with a fuel-injected 250cc air-cooled engine that's perfect for all skill levels.</p>
+                        <ul class="list-unstyled mt-3" style="font-size: 0.9rem;">
+                            <li><strong>Engine:</strong> 250cc Air-Cooled 4-Stroke</li>
+                            <li><strong>Transmission:</strong> 5-Speed</li>
+                            <li><strong>Starter:</strong> Electric</li>
+                            <li><strong>Fuel Type:</strong> Gasoline</li>
+                        </ul>
+                        <h6 class="card-subtitle mt-auto mb-2 text-muted">₱285,000</h6>
+                        <div class="">
+                            <button class="btn btn-success add-to-cart-btn"
+                                data-name="Honda CRF250F"
+                                data-price="5999"
+                                data-image="images/CRF250F-Slider-1.jpg"
+                            >Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- More Honda Products -->
+            <div class="col-md-6 col-lg-3 mb-4">
+                <div class="card h-100 product-card">
+                    <img src="images/crf 125f.avif" class="card-img-top">
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title">Honda CRF125F</h5>
+                        <p class="card-text">A fantastic mid-sized bike with a 125cc engine and 4-speed manual clutch, ideal for building core riding skills.</p>
+                        <ul class="list-unstyled mt-3" style="font-size: 0.9rem;">
+                            <li><strong>Engine:</strong> 125cc Air-Cooled 4-Stroke</li>
+                            <li><strong>Transmission:</strong> 4-Speed</li>
+                            <li><strong>Starter:</strong> Electric</li>
+                            <li><strong>Fuel Type:</strong> Gasoline</li>
+                        </ul>
+                        <h6 class="card-subtitle mt-auto mb-2 text-muted">₱199,000</h6>
+                        <div class="">
+                            <button class="btn btn-success add-to-cart-btn"
+                                data-name="Honda CRF125F"
+                                data-price="2999"
+                                data-image="images/crf 125f.avif"
+                            >Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-3 mb-4">
+                <div class="card h-100 product-card">
+                    <img src="images/crf 450 rwe.jpg" class="card-img-top">
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title">Honda CRF450RWE</h5>
+                        <p class="card-text">The "Works Edition" comes with factory-level upgrades, including a Yoshimura exhaust and premium suspension coatings.</p>
+                        <ul class="list-unstyled mt-3" style="font-size: 0.9rem;">
+                            <li><strong>Engine:</strong> 449cc Liquid-Cooled 4-Stroke</li>
+                            <li><strong>Transmission:</strong> 5-Speed</li>
+                            <li><strong>Starter:</strong> Electric</li>
+                            <li><strong>Fuel Type:</strong> Gasoline</li>
+                        </ul>
+                        <h6 class="card-subtitle mt-auto mb-2 text-muted">₱720,000</h6>
+                        <div class="">
+                            <button class="btn btn-success add-to-cart-btn"
+                                data-name="Honda CRF450RWE"
+                                data-price="10999"
+                                data-image="images/crf 450 rwe.jpg"
+                            >Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-3 mb-4">
+                <div class="card h-100 product-card">
+                    <img src="images/crf 110f.jpg" class="card-img-top">
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title">Honda CRF110F</h5>
+                        <p class="card-text">Packed with features like an electric starter and a clutchless 4-speed transmission, making it a favorite for young riders.</p>
+                        <ul class="list-unstyled mt-3" style="font-size: 0.9rem;">
+                            <li><strong>Engine:</strong> 109cc Air-Cooled 4-Stroke</li>
+                            <li><strong>Transmission:</strong> 4-Speed, Auto Clutch</li>
+                            <li><strong>Starter:</strong> Electric</li>
+                            <li><strong>Fuel Type:</strong> Gasoline</li>
+                        </ul>
+                        <h6 class="card-subtitle mt-auto mb-2 text-muted">₱155,000</h6>
+                        <div class="">
+                            <button class="btn btn-success add-to-cart-btn"
+                                data-name="Honda CRF110F"
+                                data-price="1499"
+                                data-image="images/crf 110f.jpg"
+                            >Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-3 mb-4">
+                <div class="card h-100 product-card">
+                    <img src="images/2024-Honda-CRF50-right-side.jpg" class="card-img-top">
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title">Honda CRF50F</h5>
+                        <p class="card-text">The iconic starter bike for the youngest riders, featuring a bulletproof 49cc engine and automatic clutch.</p>
+                        <ul class="list-unstyled mt-3" style="font-size: 0.9rem;">
+                            <li><strong>Engine:</strong> 49cc Air-Cooled 4-Stroke</li>
+                            <li><strong>Transmission:</strong> 3-Speed, Auto Clutch</li>
+                            <li><strong>Starter:</strong> Kick</li>
+                            <li><strong>Fuel Type:</strong> Gasoline</li>
+                        </ul>
+                        <h6 class="card-subtitle mt-auto mb-2 text-muted">₱99,000</h6>
+                        <div class="">
+                            <button class="btn btn-success add-to-cart-btn"
+                                data-name="Honda CRF50F"
+                                data-price="999"
+                                data-image="images/2024-Honda-CRF50-right-side.jpg"
+                            >Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- Even More Honda -->
+            <div class="col-md-6 col-lg-3 mb-4">
+                <div class="card h-100 product-card">
+                    <img src="images/crf 150r.avif" class="card-img-top">
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title">Honda CRF150R</h5>
+                        <p class="card-text">A high-performance mini racer with a potent 149cc Unicam four-stroke engine, designed to give young riders a competitive edge.</p>
+                        <ul class="list-unstyled mt-3" style="font-size: 0.9rem;">
+                            <li><strong>Engine:</strong> 149cc Liquid-Cooled 4-Stroke</li>
+                            <li><strong>Transmission:</strong> 5-Speed</li>
+                            <li><strong>Starter:</strong> Kick</li>
+                            <li><strong>Fuel Type:</strong> Gasoline</li>
+                        </ul>
+                        <h6 class="card-subtitle mt-auto mb-2 text-muted">₱350,000</h6>
+                        <div class="">
+                            <button class="btn btn-success add-to-cart-btn"
+                                data-name="Honda CRF150R"
+                                data-price="3999"
+                                data-image="images/crf 150r.avif"
+                            >Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-3 mb-4">
+                <div class="card h-100 product-card">
+                    <img src="images/crf 300l.avif" class="card-img-top">
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title">Honda CRF300L</h5>
+                        <p class="card-text">The ultimate lightweight dual-sport, ready for any adventure with its responsive 286cc engine, slim design, and long-travel suspension.</p>
+                        <ul class="list-unstyled mt-3" style="font-size: 0.9rem;">
+                            <li><strong>Engine:</strong> 286cc Liquid-Cooled 4-Stroke</li>
+                            <li><strong>Transmission:</strong> 6-Speed</li>
+                            <li><strong>Starter:</strong> Electric</li>
+                            <li><strong>Fuel Type:</strong> Gasoline</li>
+                        </ul>
+                        <h6 class="card-subtitle mt-auto mb-2 text-muted">₱260,000</h6>
+                        <div class="">
+                            <button class="btn btn-success add-to-cart-btn"
+                                data-name="Honda CRF300L"
+                                data-price="4999"
+                                data-image="images/crf 300l.avif"
+                            >Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+    <footer class="footer"><div class="container text-center"><span>&copy; 2025 Moto-Xtreme. All Rights Reserved.</span></div></footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+    function getCart() {
+        return JSON.parse(localStorage.getItem('cartItems') || '[]');
+    }
+    function setCart(cart) {
+        localStorage.setItem('cartItems', JSON.stringify(cart));
+        document.getElementById('cart-count').textContent = cart.reduce((sum, item) => sum + item.qty, 0);
+    }
+    document.addEventListener('DOMContentLoaded', function() {
+        setCart(getCart());
+        document.querySelectorAll('.add-to-cart-btn').forEach(function(btn) {
+            btn.addEventListener('click', function(e) {
+                e.preventDefault();
+                const name = btn.getAttribute('data-name');
+                const price = parseFloat(btn.getAttribute('data-price'));
+                const image = btn.getAttribute('data-image');
+                let cart = getCart();
+                let found = cart.find(item => item.name === name);
+                if (found) {
+                    found.qty += 1;
+                } else {
+                    cart.push({ name, price, image, qty: 1 });
+                }
+                setCart(cart);
+                btn.textContent = "Added!";
+                btn.disabled = true;
+                setTimeout(() => {
+                    btn.textContent = "Add to Cart";
+                    btn.disabled = false;
+                }, 1000);
+            });
+        });
+    });
+    </script>
+</body>
+</html>
